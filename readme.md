@@ -1,7 +1,5 @@
 # Plaid Item Manager
 
-# Plaid Item Manager
-
 A command-line application for viewing, removing, and rotating Plaid access tokens.
 
 ## Setup
