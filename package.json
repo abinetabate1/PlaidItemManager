@@ -1,0 +1,7 @@
+{
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "plaid": "^53.0.0"
+  }
+}
