@@ -10,11 +10,13 @@ Create a `.env` file:
 PLAID_CLIENT_ID=your-client-id
 PLAID_SECRET=your-secret
 PLAID_ENV=sandbox
+```
 
 Install required packages:
 
 ```
 npm install plaid dotenv
+```
 
 ## Usage
 
@@ -24,6 +26,7 @@ Provide the access token as a command-line option:
 node app.js item-get --access-token access-sandbox-xxxxxxxx
 node app.js item-remove --access-token access-sandbox-xxxxxxxx
 node app.js item-rotate --access-token access-sandbox-xxxxxxxx
+```
 
 
 Alternatively, omit the access-token option and enter it when prompted:
@@ -32,6 +35,7 @@ Alternatively, omit the access-token option and enter it when prompted:
 node app.js item-get
 node app.js item-remove
 node app.js item-rotate
+```
 
 ## Commands
 
